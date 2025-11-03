@@ -1,0 +1,26 @@
+
+:root{ --primary:#0ea5a4; --accent:#6d28d9; --muted:#25406b; --bg:#f8fafc; --card:#ffffff }
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial;margin:0;background:var(--bg);color:#0f172a}
+.container{max-width:1080px;margin:0 auto;padding:20px}
+.header-inner{display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-text{font-weight:700}
+.logo-horizontal{height:48px}
+.logo-compact{height:80px;display:block;margin-bottom:10px}
+.nav{display:flex;gap:18px;align-items:center}
+.btn{padding:10px 14px;border-radius:8px;border:1px solid rgba(0,0,0,0.06);text-decoration:none;cursor:pointer;display:inline-block}
+.btn.primary{background:linear-gradient(90deg,var(--primary),#0891b2);color:white;border:0}
+.hero{display:grid;grid-template-columns:1fr 420px;gap:24px;align-items:center;margin-top:20px}
+.hero-image img{width:100%;border-radius:12px;height:100%;object-fit:cover}
+.grid-section{margin-top:36px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 8px 24px rgba(2,6,23,0.06)}
+.contact-form label{display:block;margin-bottom:10px}
+.contact-form input,.contact-form textarea{width:100%;padding:8px;border-radius:8px;border:1px solid rgba(0,0,0,0.06);margin-top:6px}
+.site-footer{border-top:1px solid rgba(15,23,42,0.04);padding:20px 0;margin-top:40px;color:var(--muted);text-align:center}
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr; padding-bottom:10px}
+  .grid-3{grid-template-columns:1fr}
+  .nav{display:none}
+}
